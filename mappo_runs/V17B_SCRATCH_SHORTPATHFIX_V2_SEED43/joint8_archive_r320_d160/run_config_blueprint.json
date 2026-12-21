@@ -1,0 +1,63 @@
+{
+    "version":  "B3_MAPPO_STABILITY_V7",
+    "ppo_v7_mode":  "stable",
+    "ppo_v7_options":  {
+                           "value_loss":  "clipped_huber",
+                           "value_clip_epsilon":  0.2,
+                           "huber_delta":  1.0,
+                           "target_kl":  0.03,
+                           "time_unit_seconds":  0.0
+                       },
+    "routing_encoder":  "residual_edge_gat",
+    "routing_backbone":  "directed_graph_gnn",
+    "dispatch_backbone":  "pooled",
+    "dispatch_mask_mode":  "operation_first",
+    "graph_fingerprint":  "316b8e7a8a937bc4aca2f440586309de9ba631c36f9ffab68cbce11e06eb4c63",
+    "graph_nodes":  105,
+    "graph_edges":  328,
+    "graph_layers":  2,
+    "heads":  2,
+    "model_file":  "C:\\MARL_AnyLogic\\MAPPO_NEW\\thesis\\envs\\Matrix_RL_debug.zip",
+    "episodes":  645,
+    "sim_seconds":  1800,
+    "max_events":  20000,
+    "seed":  43,
+    "fleetsize":  20,
+    "max_fleetsize":  20,
+    "single_dispatch_policy":  false,
+    "stop_mask_mode":  "forbid_when_move",
+    "hidden":  32,
+    "gamma":  0.9,
+    "gae_lambda":  0.95,
+    "clip":  0.1,
+    "lr":  0.0001,
+    "epochs":  5,
+    "mini_batches":  1,
+    "guide_start":  1.5,
+    "guide_final":  1.5,
+    "guide_decay_episodes":  1,
+    "diagnostic_samples":  1024,
+    "parity_samples":  64,
+    "min_candidate_map_rate":  0.99,
+    "final_used_guide_strength":  1.5,
+    "architecture":  {
+                         "routing_encoder":  "residual_edge_gat",
+                         "graph_layers":  2,
+                         "heads":  2,
+                         "feature_order":  [
+                                               "relative_edge_length",
+                                               "dx",
+                                               "dy"
+                                           ],
+                         "edge_units":  "original graph coordinate units / graph span",
+                         "directed_arcs":  328
+                     },
+    "torch_version":  "2.14.1+cpu",
+    "sources":  [
+                    "Lei-Kun/DRL-and-graph-neural-network-for-routing-problems",
+                    "aalp75/neural-execution-graph-algorithms",
+                    "marlbenchmark/on-policy"
+                ],
+    "note":  "V8 fine-tuning: train/eval fleet size must equal this fleetsize",
+    "transfer_from_fleetsize":  15
+}

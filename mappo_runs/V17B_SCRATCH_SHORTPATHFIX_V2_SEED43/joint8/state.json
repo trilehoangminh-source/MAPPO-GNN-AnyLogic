@@ -1,0 +1,48 @@
+{
+  "last_episode": 270,
+  "checkpoint": "C:\\MARL_AnyLogic\\MAPPO_NEW\\thesis\\mappo_runs\\V17B_SCRATCH_SHORTPATHFIX_V2_SEED43\\joint8\\rolling_slot_0.pt",
+  "checkpoint_sha256": "bea9ce44b3acaa5d5aad2b0df566a80ac094362af2fecdc6230e6796046104d0",
+  "run_seconds": 41177.12,
+  "snapshots": [
+    "C:\\MARL_AnyLogic\\MAPPO_NEW\\thesis\\mappo_runs\\V17B_SCRATCH_SHORTPATHFIX_V2_SEED43\\joint8\\snapshot_ep_0010.pt",
+    "C:\\MARL_AnyLogic\\MAPPO_NEW\\thesis\\mappo_runs\\V17B_SCRATCH_SHORTPATHFIX_V2_SEED43\\joint8\\snapshot_ep_0020.pt",
+    "C:\\MARL_AnyLogic\\MAPPO_NEW\\thesis\\mappo_runs\\V17B_SCRATCH_SHORTPATHFIX_V2_SEED43\\joint8\\snapshot_ep_0030.pt",
+    "C:\\MARL_AnyLogic\\MAPPO_NEW\\thesis\\mappo_runs\\V17B_SCRATCH_SHORTPATHFIX_V2_SEED43\\joint8\\snapshot_ep_0040.pt",
+    "C:\\MARL_AnyLogic\\MAPPO_NEW\\thesis\\mappo_runs\\V17B_SCRATCH_SHORTPATHFIX_V2_SEED43\\joint8\\snapshot_ep_0050.pt",
+    "C:\\MARL_AnyLogic\\MAPPO_NEW\\thesis\\mappo_runs\\V17B_SCRATCH_SHORTPATHFIX_V2_SEED43\\joint8\\snapshot_ep_0060.pt",
+    "C:\\MARL_AnyLogic\\MAPPO_NEW\\thesis\\mappo_runs\\V17B_SCRATCH_SHORTPATHFIX_V2_SEED43\\joint8\\snapshot_ep_0070.pt",
+    "C:\\MARL_AnyLogic\\MAPPO_NEW\\thesis\\mappo_runs\\V17B_SCRATCH_SHORTPATHFIX_V2_SEED43\\joint8\\snapshot_ep_0080.pt",
+    "C:\\MARL_AnyLogic\\MAPPO_NEW\\thesis\\mappo_runs\\V17B_SCRATCH_SHORTPATHFIX_V2_SEED43\\joint8\\snapshot_ep_0090.pt",
+    "C:\\MARL_AnyLogic\\MAPPO_NEW\\thesis\\mappo_runs\\V17B_SCRATCH_SHORTPATHFIX_V2_SEED43\\joint8\\snapshot_ep_0100.pt",
+    "C:\\MARL_AnyLogic\\MAPPO_NEW\\thesis\\mappo_runs\\V17B_SCRATCH_SHORTPATHFIX_V2_SEED43\\joint8\\snapshot_ep_0110.pt",
+    "C:\\MARL_AnyLogic\\MAPPO_NEW\\thesis\\mappo_runs\\V17B_SCRATCH_SHORTPATHFIX_V2_SEED43\\joint8\\snapshot_ep_0120.pt",
+    "C:\\MARL_AnyLogic\\MAPPO_NEW\\thesis\\mappo_runs\\V17B_SCRATCH_SHORTPATHFIX_V2_SEED43\\joint8\\snapshot_ep_0130.pt",
+    "C:\\MARL_AnyLogic\\MAPPO_NEW\\thesis\\mappo_runs\\V17B_SCRATCH_SHORTPATHFIX_V2_SEED43\\joint8\\snapshot_ep_0140.pt",
+    "C:\\MARL_AnyLogic\\MAPPO_NEW\\thesis\\mappo_runs\\V17B_SCRATCH_SHORTPATHFIX_V2_SEED43\\joint8\\snapshot_ep_0150.pt",
+    "C:\\MARL_AnyLogic\\MAPPO_NEW\\thesis\\mappo_runs\\V17B_SCRATCH_SHORTPATHFIX_V2_SEED43\\joint8\\snapshot_ep_0160.pt",
+    "C:\\MARL_AnyLogic\\MAPPO_NEW\\thesis\\mappo_runs\\V17B_SCRATCH_SHORTPATHFIX_V2_SEED43\\joint8\\snapshot_ep_0170.pt",
+    "C:\\MARL_AnyLogic\\MAPPO_NEW\\thesis\\mappo_runs\\V17B_SCRATCH_SHORTPATHFIX_V2_SEED43\\joint8\\snapshot_ep_0180.pt",
+    "C:\\MARL_AnyLogic\\MAPPO_NEW\\thesis\\mappo_runs\\V17B_SCRATCH_SHORTPATHFIX_V2_SEED43\\joint8\\snapshot_ep_0190.pt",
+    "C:\\MARL_AnyLogic\\MAPPO_NEW\\thesis\\mappo_runs\\V17B_SCRATCH_SHORTPATHFIX_V2_SEED43\\joint8\\snapshot_ep_0200.pt",
+    "C:\\MARL_AnyLogic\\MAPPO_NEW\\thesis\\mappo_runs\\V17B_SCRATCH_SHORTPATHFIX_V2_SEED43\\joint8\\snapshot_ep_0210.pt",
+    "C:\\MARL_AnyLogic\\MAPPO_NEW\\thesis\\mappo_runs\\V17B_SCRATCH_SHORTPATHFIX_V2_SEED43\\joint8\\snapshot_ep_0220.pt",
+    "C:\\MARL_AnyLogic\\MAPPO_NEW\\thesis\\mappo_runs\\V17B_SCRATCH_SHORTPATHFIX_V2_SEED43\\joint8\\snapshot_ep_0230.pt",
+    "C:\\MARL_AnyLogic\\MAPPO_NEW\\thesis\\mappo_runs\\V17B_SCRATCH_SHORTPATHFIX_V2_SEED43\\joint8\\snapshot_ep_0240.pt",
+    "C:\\MARL_AnyLogic\\MAPPO_NEW\\thesis\\mappo_runs\\V17B_SCRATCH_SHORTPATHFIX_V2_SEED43\\joint8\\snapshot_ep_0250.pt",
+    "C:\\MARL_AnyLogic\\MAPPO_NEW\\thesis\\mappo_runs\\V17B_SCRATCH_SHORTPATHFIX_V2_SEED43\\joint8\\snapshot_ep_0260.pt",
+    "C:\\MARL_AnyLogic\\MAPPO_NEW\\thesis\\mappo_runs\\V17B_SCRATCH_SHORTPATHFIX_V2_SEED43\\joint8\\snapshot_ep_0270.pt"
+  ],
+  "source_checkpoint": null,
+  "joint_role_sources": {
+    "routing8": {
+      "episode": 50,
+      "checkpoint": "C:\\MARL_AnyLogic\\MAPPO_NEW\\thesis\\mappo_runs\\V17B_SCRATCH_SHORTPATHFIX_V2_SEED43\\routing8\\snapshot_ep_0050.pt",
+      "checkpoint_sha256": "ea29577be786a7b959410c301709bba604d18452a8cbeeed61d94ee9a7a0b732"
+    },
+    "dispatch8": {
+      "episode": 160,
+      "checkpoint": "C:\\MARL_AnyLogic\\MAPPO_NEW\\thesis\\mappo_runs\\V17B_SCRATCH_SHORTPATHFIX_V2_SEED43\\dispatch8\\snapshot_ep_0160.pt",
+      "checkpoint_sha256": "0329e01c499dd8e46644be49334f27ab3b315ac0d0d2f110664dc93cebbd938b"
+    }
+  }
+}

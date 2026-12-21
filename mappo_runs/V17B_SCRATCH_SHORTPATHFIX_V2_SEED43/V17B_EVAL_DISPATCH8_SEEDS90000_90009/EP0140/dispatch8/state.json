@@ -1,0 +1,5 @@
+{
+  "last_episode": 140,
+  "checkpoint": "C:\\MARL_AnyLogic\\MAPPO_NEW\\thesis\\mappo_runs\\V17B_SCRATCH_SHORTPATHFIX_V2_SEED43\\V17B_EVAL_DISPATCH8_SEEDS90000_90009\\EP0140\\dispatch8\\snapshot_ep_0140.pt",
+  "checkpoint_sha256": "7b0f31221360260325353767e86923abe7700685a53f6044365ea10ef7f7c5b0"
+}
