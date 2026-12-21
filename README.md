@@ -100,18 +100,35 @@ During role-specific pretraining, non-learning controllers provide decisions for
 
 ## 4. Experimental Results
 
-The following results were recorded in project experiments against a baseline using DQN-based routing and PPO-based dispatching. The throughput metric is the mean number of completed jobs (`JobDone`) over the evaluation horizon.
+The results below use the **V17-B Traffic-GATv2** routing actor with seven edge features. Evaluation uses greedy actions for 3,600 simulated seconds per seed with PPO updates disabled.
 
-| Fleet size | Baseline mean JobDone | MAPPO-based mean JobDone | Relative improvement |
+### Validation and checkpoint selection
+
+The run used training seed 43. Routing was pretrained for 50 episodes and dispatching for 160 episodes before joint training at 8, 12 and 16 AGVs. Checkpoints were selected using the same 10 validation seeds (`90000–90009`).
+
+| Training stage | Selected checkpoint | Completed jobs/h (mean ± SD) | Invalid routing actions |
 | --- | ---: | ---: | ---: |
-| 16 AGVs | 11.0 | 13.0 | **+18.2%** |
-| 20 AGVs | 4.9 | 8.2 | **+67.3%** |
+| Joint8 | [EP270](mappo_runs/V17B_SCRATCH_SHORTPATHFIX_V2_SEED43/V17B_EVAL_JOINT8_R50D160_SEEDS90000_90009/EP0270/joint8/heldout_joint8_10seeds_3600s.jsonl) | 12.1 ± 2.23 | 8.38% |
+| Joint12 | [EP490](mappo_runs/V17B_SCRATCH_SHORTPATHFIX_V2_SEED43/V17B_EVAL_JOINT12_SEEDS90000_90009/EP0490/joint12/heldout_joint12_10seeds_3600s.jsonl) | 17.7 ± 1.83 | 3.67% |
+| Joint16 | [EP360](mappo_runs/V17B_SCRATCH_SHORTPATHFIX_V2_SEED43/V17B_EVAL_JOINT16_SEEDS90000_90009/EP0360/joint16/heldout_joint16_10seeds_3600s.jsonl) | 18.6 ± 2.55 | 7.38% |
 
-For the reported 20-AGV experiment, 10 held-out simulation seeds (900001–900010) yielded an average of 8.2 completed jobs and 10.2 blocking events per run. The observed reduction in blocking events relative to the baseline was approximately 50%.
+### Held-out test across fleet sizes
 
-The evaluation pipeline supports deterministic greedy policy evaluation for 3,600 simulated seconds per seed without PPO updates. It records checkpoint identifiers, seeds and environment statistics, including completed jobs, blocking, livelock, target reached and wrong target events.
+The selected **Joint16 EP360** checkpoint was evaluated at all seven fleet sizes with the same 10 held-out seeds (`920001–920010`). The policy weights were fixed across all 70 runs. Fleet sizes 10, 14, 18 and 20 were absent from the training curriculum for this checkpoint.
 
-**Interpretation:** These are descriptive results from the reported project runs, not a claim of statistical significance, guaranteed collision-free operation or generalization to physical factories. The raw baseline logs and matching experiment checkpoints are not included in the current public repository; the figures should not be interpreted as independently reproducible from this source checkout alone. The results are not attributed specifically to the latest traffic-edge architecture revision without a matching checkpoint record.
+| AGVs | Completed jobs/h (mean ± SD) | Blocking events/h | Targets reached per AGV | Pooled lead time (min) |
+| ---: | ---: | ---: | ---: | ---: |
+| 8 | 13.30 ± 2.31 | 4.00 | 37.49 | 29.69 |
+| 10 | 14.60 ± 1.17 | 8.10 | 35.81 | 29.86 |
+| 12 | 16.20 ± 2.70 | 19.00 | 31.68 | 30.52 |
+| 14 | 15.60 ± 4.67 | 20.20 | 29.51 | 33.46 |
+| 16 | **16.40 ± 6.74** | 16.50 | 27.61 | 32.12 |
+| 18 | 12.00 ± 5.79 | 29.70 | 20.26 | 31.88 |
+| 20 | 9.00 ± 5.29 | 24.20 | 16.26 | 29.69 |
+
+Mean throughput was highest at 16 AGVs and declined at 18 and 20 AGVs. One 16-AGV seed completed zero jobs and is included in the throughput mean and standard deviation. Pooled lead time averages the time from part creation to completion across all products completed at each fleet size. It excludes parts unfinished at the end of the simulation.
+
+[Per-seed test logs and figures](mappo_runs/V17B_SCRATCH_SHORTPATHFIX_V2_SEED43/TEST_JOINT16_EP0360_SEEDS920001_920010) · [Run archive](mappo_runs/V17B_SCRATCH_SHORTPATHFIX_V2_SEED43)
 
 ## 5. Repository Structure
 
@@ -171,7 +188,7 @@ py -3.11 -m venv .venv311
 
 ### Training and evaluation
 
-Before running a full experiment, prepare the compatible AnyLogic RL simulator export (`.zip`), configuration/topology blueprint and any required initialization checkpoints. These generated artifacts are excluded from Git by the current `.gitignore`. The evaluation and animation scripts also require the matching trained checkpoints and run metadata.
+Before running a full experiment, prepare the compatible AnyLogic RL simulator export (`.zip`), configuration/topology blueprint and any required initialization checkpoints. The [V17-B run archive](mappo_runs/V17B_SCRATCH_SHORTPATHFIX_V2_SEED43) includes checkpoints, run metadata and evaluation logs. Install Git LFS before cloning or run `git lfs pull` in an existing clone to download the checkpoint files.
 
 Inspect the available command-line options:
 
