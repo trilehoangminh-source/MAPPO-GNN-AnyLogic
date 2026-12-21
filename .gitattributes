@@ -1,0 +1,2 @@
+/mappo_runs/V17B_SCRATCH_SHORTPATHFIX_V2_SEED43/** -text
+/mappo_runs/V17B_SCRATCH_SHORTPATHFIX_V2_SEED43/**/*.pt filter=lfs diff=lfs merge=lfs -text

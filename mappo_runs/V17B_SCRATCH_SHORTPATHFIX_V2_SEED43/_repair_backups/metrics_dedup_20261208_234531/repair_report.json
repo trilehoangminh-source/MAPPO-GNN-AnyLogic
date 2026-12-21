@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-12-08T23:45:31.503276+07:00",
+  "run": "C:\\MARL_AnyLogic\\MAPPO_NEW\\thesis\\mappo_runs\\V17B_SCRATCH_SHORTPATHFIX_V2_SEED43\\routing8",
+  "saved_episode": 140,
+  "backup": "C:\\MARL_AnyLogic\\MAPPO_NEW\\thesis\\mappo_runs\\V17B_SCRATCH_SHORTPATHFIX_V2_SEED43\\_repair_backups\\metrics_dedup_20261208_234531",
+  "original_rows": 143,
+  "repaired_rows": 140,
+  "removed_original_line_numbers": [
+    136,
+    138,
+    140
+  ],
+  "retained_terminal_elapsed": {
+    "135": 202.281,
+    "136": 311.578,
+    "137": 289.219
+  },
+  "removed_background_elapsed": {
+    "135": 207.203,
+    "136": 318.922,
+    "137": 287.953
+  },
+  "evidence": [
+    "Background console timings captured in this chat",
+    "Cumulative round(previous_run_seconds + elapsed, 2) equals unchanged state.run_seconds exactly",
+    "Current checkpoint, state hash and snapshot EP140 SHA256 match"
+  ],
+  "run_seconds": 39704.66,
+  "original_hashes": {
+    "metrics.jsonl": "b4532600141890f0e542466e03a8bbf87704e288381dce32e5b8a29eb13611af",
+    "state.json": "9862f7bf7c37f3accd77b311dcc1664e658e0156930b1ee67086b38be2364b63",
+    "experiment.json": "6d13b8cec9ba6dca872e63b01924d0728de0327f5860a7bda97805285f926462",
+    "run_config_blueprint.json": "6c33765c4c41bcd6d70e114ea0cfcd592804dbc2d40a13ffa63746aa8f0ba58c",
+    "rolling_slot_0.pt": "065581fc5a95d52ebdb9191347847fc458e21999808f6b8c24a2ca3f5a62e560",
+    "rolling_slot_1.pt": "9c94a4d3cbde59dddd5422cc607a3414c0773d9cfbdf6382e3dea2d82122cf25",
+    "snapshot_ep_0140.pt": "065581fc5a95d52ebdb9191347847fc458e21999808f6b8c24a2ca3f5a62e560"
+  },
+  "limitation": "This repairs metrics bookkeeping, not the historical fact of concurrent execution; all raw records are preserved."
+}

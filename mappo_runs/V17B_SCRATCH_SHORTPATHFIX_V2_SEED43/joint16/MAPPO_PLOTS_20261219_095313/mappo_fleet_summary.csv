@@ -1,0 +1,2 @@
+﻿source_file,phase,fleet_size,last_episode,n_episodes,window,jobDone_avg,targets_avg,targets_per_agv_avg,block_avg,liveLock_avg,wrongTarget_avg,reward_avg
+C:\MARL_AnyLogic\MAPPO_NEW\thesis\mappo_runs\V17B_SCRATCH_SHORTPATHFIX_V2_SEED43\joint16\metrics.jsonl,joint16,16,360,360,10,17.5,474.1,29.63125,40.4,212.2,15.8,3821.9300000000208

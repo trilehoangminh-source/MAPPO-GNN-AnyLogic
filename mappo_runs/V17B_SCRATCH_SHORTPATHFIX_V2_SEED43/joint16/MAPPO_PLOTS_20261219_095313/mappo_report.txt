@@ -1,0 +1,26 @@
+MAPPO TRAINING METRICS — LOCAL REPORT
+WARNING: training metrics, not held-out evaluation.
+Fig. 5–8-inspired plots do NOT reproduce the author's experiments.
+Training episode != paper training step; cumulative events is a proxy only.
+Products Completed is mapped to statistics.jobDone. Lead time is not logged here.
+---------------------------------------------------------------------------
+
+[joint16 (16 AGV)] C:\MARL_AnyLogic\MAPPO_NEW\thesis\mappo_runs\V17B_SCRATCH_SHORTPATHFIX_V2_SEED43\joint16\metrics.jsonl
+Episode 1–360 | 360 rows | window=10
+jobDone            last=    17.500 first=    16.800 prev=    16.700 delta=   +0.800
+targetReached      last=   474.100 first=   444.300 prev=   463.900 delta=  +10.200
+block              last=    40.400 first=    50.000 prev=    42.300 delta=   -1.900
+liveLock           last=   212.200 first=   184.200 prev=   195.500 delta=  +16.700
+wrongTarget        last=    15.800 first=    58.200 prev=    15.400 delta=   +0.400
+notArrived         last=    46.000 first=    48.900 prev=    46.000 delta=   +0.000
+taken_invalid      last=   132.600 first=   465.500 prev=   131.200 delta=   +1.400
+dispatch           last=   489.900 first=   461.300 prev=   483.300 delta=   +6.600
+delivered_reward   last=  3821.930 first=  2929.683 prev=  3764.630 delta=  +57.300
+End reasons: environment_terminal=360
+Selected mask violations (sum): 74783
+PPO audit failures: 0
+PPO updated routing: 360/360 episode(s)
+PPO updated dispatch_front: 360/360 episode(s)
+PPO updated dispatch_rear: 360/360 episode(s)
+
+NOTE: To compare Fig.8 statistically, evaluate on matched held-out seeds & definitions.
